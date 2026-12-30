@@ -1,0 +1,5 @@
+{
+  "id": "network",
+  "name": ["Network", "Red"],
+  "about": ["What you download ↓ and upload ↑ each second, by Wi-Fi or cable. It counts the traffic and never reads what is in it", "Lo que bajas ↓ y subes ↑ cada segundo, por wifi o por cable. Cuenta el tráfico, pero nunca mira su contenido"]
+}
